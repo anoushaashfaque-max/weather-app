@@ -47,7 +47,8 @@ const WeatherApp = () => {
         
         setLoading(true);
         setError(null);
-        const URL = `https://api.openweathermap.org/data/2.5/weather?q=${cityName.trim()}&appid=${'c5d50ddddd1c3ea7491cf1a0ee460667'}&units=metric`;
+        const API_Key = import.meta.env.VITE_WEATHER_API_KEY;
+        const URL = `https://api.openweathermap.org/data/2.5/weather?q=${cityName.trim()}&appid=${API_Key}&units=metric`;
         try {
             const response = await fetch(URL);
             

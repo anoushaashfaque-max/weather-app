@@ -129,3 +129,5 @@ If something goes wrong (wrong city / no internet), a clear error message is dis
 This project is for **learning / portfolio** purposes.  
 You can customize and reuse the structure and UI for your own weather projects.
 
+
+
